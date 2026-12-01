@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Таза Қадам · Zero Waste</title>
+<style>
+:root{--bg:#f1f4ee;--ink:#14231b;--mut:#51635a;--g:#24553f;--g2:#357a59;--lime:#cfe66a;--card:#fff;--line:#d5ded3;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#101a15;--ink:#e8f0e9;--mut:#9fb3a7;--g:#8fd0ac;--g2:#6fb78f;--lime:#cfe66a;--card:#18261f;--line:#2b3d33}}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Trebuchet MS",Verdana,sans-serif}
+h1,h2,h3{font-family:Georgia,"Times New Roman",serif;line-height:1.15;margin:0}
+.wrap{max-width:1040px;margin:auto;padding:0 18px}
+header{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+header .wrap{display:flex;align-items:center;gap:12px;height:58px}
+.logo{font:700 20px Georgia,serif;color:var(--g);text-decoration:none;margin-right:auto}
+nav a{color:var(--ink);text-decoration:none;margin:0 8px;font-size:15px}
+.lang button{border:1px solid var(--line);background:var(--card);color:var(--ink);padding:6px 9px;cursor:pointer;font:inherit;font-size:13px}
+.lang button:first-child{border-radius:8px 0 0 8px}.lang button:last-child{border-radius:0 8px 8px 0}
+.lang button.on{background:var(--g);color:#fff;border-color:var(--g)}
+.hero{padding:56px 0 40px}
+.hero h1{font-size:clamp(34px,7vw,64px);max-width:15ch}
+.hero p{max-width:52ch;color:var(--mut);font-size:18px;margin:18px 0 26px}
+.btn{display:inline-block;background:var(--g);color:#fff;border:0;border-radius:10px;padding:13px 22px;font:700 16px inherit;font-family:inherit;cursor:pointer;text-decoration:none}
+.btn:hover{background:var(--g2)}.btn.alt{background:var(--lime);color:#14231b}
+.btn:focus-visible,input:focus-visible,select:focus-visible,a:focus-visible,.lang button:focus-visible{outline:3px solid var(--lime);outline-offset:2px}
+section{padding:44px 0}section h2{font-size:clamp(26px,4vw,38px);margin-bottom:6px}
+.sub{color:var(--mut);margin:0 0 24px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:14px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px;display:flex;flex-direction:column;gap:6px}
+.ico{font-size:44px;line-height:1;height:78px;display:flex;align-items:center;justify-content:center;border-radius:10px;background:var(--bg)}
+.card h3{font-size:18px}.price{font-weight:700;color:var(--g);font-size:18px}
+.tag{font-size:13px;color:var(--mut)}
+.card .btn{margin-top:auto;padding:10px;font-size:15px}
+.box{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+label{display:block;font-size:14px;color:var(--mut);margin:12px 0 4px}
+input,select,textarea{width:100%;padding:11px 12px;border:1px solid var(--line);border-radius:9px;background:var(--bg);color:var(--ink);font:inherit}
+.res{background:var(--g);color:#fff;border-radius:14px;padding:20px;display:flex;flex-direction:column;justify-content:center;min-height:180px}
+:root[data-theme="dark"] .res{color:#0d1a13}
+.res b{font:700 44px Georgia,serif;display:block;line-height:1.1}
+.res small{opacity:.9}
+.cart-row{display:flex;justify-content:space-between;gap:8px;align-items:center;padding:8px 0;border-bottom:1px solid var(--line)}
+.cart-row button{border:1px solid var(--line);background:var(--bg);color:var(--ink);border-radius:6px;width:28px;height:28px;cursor:pointer}
+.total{font:700 22px Georgia,serif;display:flex;justify-content:space-between;margin-top:12px}
+.ok{background:var(--lime);color:#14231b;padding:12px 14px;border-radius:10px;margin-top:12px;font-weight:700}
+.err{color:#b3261e;font-size:14px;margin-top:6px}
+footer{padding:28px 0;color:var(--mut);border-top:1px solid var(--line);font-size:14px}
+@media(max-width:720px){.two{grid-template-columns:1fr}nav{display:none}.hero{padding-top:34px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+<a class="logo" href="#top">🌿 Таза Қадам</a>
+<nav><a href="#catalog" data-i="nav1"></a><a href="#calc" data-i="nav2"></a><a href="#order" data-i="nav3"></a><a href="#contact" data-i="nav4"></a></nav>
+<div class="lang" role="group" aria-label="Language"><button data-l="kk">ҚАЗ</button><button data-l="ru">РУС</button><button data-l="en">ENG</button></div>
+</div></header>
+
+<main id="top">
+<div class="wrap hero">
+<h1 data-i="h1"></h1>
+<p data-i="hp"></p>
+<a class="btn" href="#catalog" data-i="cta1"></a> <a class="btn alt" href="#calc" data-i="cta2"></a>
+</div>
+
+<section id="catalog"><div class="wrap">
+<h2 data-i="catT"></h2><p class="sub" data-i="catS"></p>
+<div class="grid" id="grid"></div>
+</div></section>
+
+<section id="calc"><div class="wrap">
+<h2 data-i="calT"></h2><p class="sub" data-i="calS"></p>
+<div class="two"><div class="box">
+<label for="c1" data-i="c1"></label><input id="c1" type="number" min="0" value="10">
+<label for="c2" data-i="c2"></label><input id="c2" type="number" min="0" value="5">
+<label for="c3" data-i="c3"></label><input id="c3" type="number" min="0" value="4">
+<label for="c4" data-i="c4"></label><select id="c4"><option value="3">3</option><option value="6">6</option><option value="12" selected>12</option></select>
+<p><button class="btn" id="calcBtn" data-i="calB"></button></p>
+</div>
+<div class="res" aria-live="polite"><div id="calRes"></div></div></div>
+</div></section>
+
+<section id="order"><div class="wrap">
+<h2 data-i="ordT"></h2><p class="sub" data-i="ordS"></p>
+<div class="two"><div class="box">
+<div id="cart"></div>
+<div class="total"><span data-i="tot"></span><span id="sum">0 ₸</span></div>
+<p class="tag" id="co2sum"></p>
+</div>
+<form class="box" id="ordForm" novalidate>
+<label for="on" data-i="fn"></label><input id="on" autocomplete="name">
+<label for="op" data-i="fp"></label><input id="op" type="tel" autocomplete="tel" placeholder="+7 7__ ___ __ __">
+<label for="oa" data-i="fa"></label><input id="oa" autocomplete="street-address">
+<p><button class="btn" type="submit" data-i="ordB"></button></p>
+<div id="ordMsg" aria-live="polite"></div>
+</form></div>
+</div></section>
+
+<section id="contact"><div class="wrap">
+<h2 data-i="conT"></h2><p class="sub" data-i="conS"></p>
+<form class="box" id="fbForm" novalidate style="max-width:560px">
+<label for="fn2" data-i="fn"></label><input id="fn2" autocomplete="name">
+<label for="fp2" data-i="fp"></label><input id="fp2" type="tel" autocomplete="tel" placeholder="+7 7__ ___ __ __">
+<label for="fm" data-i="fm"></label><textarea id="fm" rows="3"></textarea>
+<p><button class="btn" type="submit" data-i="fbB"></button></p>
+<div id="fbMsg" aria-live="polite"></div>
+</form>
+</div></section>
+</main>
+<footer><div class="wrap" data-i="foot"></div></footer>
+
+<script>
+var T={
+kk:{nav1:"Каталог",nav2:"Калькулятор",nav3:"Тапсырыс",nav4:"Байланыс",h1:"Қоқыссыз өмір — бір қадамнан басталады",hp:"Қайта қолданылатын сөмке, бөтелке, қауырсын мен сабын. Бір реттік пластикті ауыстырыңыз және қанша СО₂ үнемдегеніңізді біліңіз.",cta1:"Каталогқа өту",cta2:"СО₂ есептеу",catT:"Каталог",catS:"Қазақстандағы бағалар, теңгемен. Әр тауардың жанында бір данадан үнемделетін СО₂ көрсетілген.",add:"Себетке",calT:"СО₂ үнемдеу калькуляторы",calS:"Аптасына қанша бір реттік зат қолданатыныңызды жазыңыз.",c1:"Пластик пакет (аптасына, дана)",c2:"Пластик бөтелке (аптасына, дана)",c3:"Бір реттік стақан (аптасына, дана)",c4:"Кезең (ай)",calB:"Есептеу",calO:"СО₂ үнемдейсіз",calK:"кг СО₂",calT2:"Бұл шамамен {t} ағашқа тең бір жылда сіңіретін көлемге.",calC:"Қайта қолданылатын жиынтық: {s} ₸ (сөмке + бөтелке + термостақан)",calE:"Кемінде бір мән енгізіңіз.",ordT:"Тапсырыс беру",ordS:"Тауарларды каталогтан таңдаңыз — сома автоматты есептеледі.",empty:"Себет бос. Каталогтан тауар қосыңыз.",tot:"Барлығы",saved:"Үнемделетін СО₂: {c} кг",fn:"Атыңыз",fp:"Телефон",fa:"Жеткізу мекенжайы",fm:"Сұрағыңыз немесе өтінішіңіз",ordB:"Тапсырыс беру",ordOk:"Рахмет, {n}! Тапсырыс қабылданды. Сомасы {s} ₸. Қоңырау шаламыз: {p}.",conT:"Кері байланыс",conS:"Сұрақ қалдырыңыз — бір жұмыс күні ішінде жауап береміз.",fbB:"Жіберу",fbOk:"Рахмет, {n}! Өтінішіңіз қабылданды, {p} нөміріне хабарласамыз.",eName:"Атыңызды жазыңыз.",ePhone:"Телефонды дұрыс жазыңыз (кемінде 10 сан).",eMsg:"Хабарламаны жазыңыз.",eCart:"Алдымен себетке тауар қосыңыз.",foot:"© 2026 Таза Қадам · Алматы · Оқу жобасы"},
+ru:{nav1:"Каталог",nav2:"Калькулятор",nav3:"Заказ",nav4:"Контакты",h1:"Жизнь без мусора начинается с одного шага",hp:"Многоразовые сумки, бутылки, щётки и мыло. Замените одноразовый пластик и узнайте, сколько СО₂ вы сэкономите.",cta1:"Перейти в каталог",cta2:"Рассчитать СО₂",catT:"Каталог",catS:"Цены в тенге. У каждого товара указано, сколько СО₂ он экономит на одной штуке.",add:"В корзину",calT:"Калькулятор экономии СО₂",calS:"Укажите, сколько одноразовых вещей вы используете в неделю.",c1:"Пластиковые пакеты (в неделю, шт.)",c2:"Пластиковые бутылки (в неделю, шт.)",c3:"Одноразовые стаканы (в неделю, шт.)",c4:"Период (месяцев)",calB:"Рассчитать",calO:"Вы сэкономите",calK:"кг СО₂",calT2:"Это примерно столько, сколько за год поглощает {t} дерева(ьев).",calC:"Многоразовый набор: {s} ₸ (сумка + бутылка + термостакан)",calE:"Введите хотя бы одно значение.",ordT:"Оформить заказ",ordS:"Выберите товары в каталоге — сумма считается автоматически.",empty:"Корзина пуста. Добавьте товар из каталога.",tot:"Итого",saved:"Экономия СО₂: {c} кг",fn:"Ваше имя",fp:"Телефон",fa:"Адрес доставки",fm:"Ваш вопрос или заявка",ordB:"Оформить заказ",ordOk:"Спасибо, {n}! Заказ принят. Сумма {s} ₸. Позвоним на {p}.",conT:"Обратная связь",conS:"Оставьте вопрос — ответим в течение рабочего дня.",fbB:"Отправить",fbOk:"Спасибо, {n}! Заявка принята, перезвоним на {p}.",eName:"Введите имя.",ePhone:"Введите корректный телефон (минимум 10 цифр).",eMsg:"Напишите сообщение.",eCart:"Сначала добавьте товар в корзину.",foot:"© 2026 Таза Қадам · Алматы · Учебный проект"},
+en:{nav1:"Catalog",nav2:"Calculator",nav3:"Order",nav4:"Contact",h1:"A waste-free life starts with one step",hp:"Reusable bags, bottles, brushes and soap. Swap single-use plastic and see how much CO₂ you save.",cta1:"Browse catalog",cta2:"Calculate CO₂",catT:"Catalog",catS:"Prices in tenge. Each item shows the CO₂ it saves per piece.",add:"Add to cart",calT:"CO₂ savings calculator",calS:"Enter how many single-use items you use per week.",c1:"Plastic bags (per week)",c2:"Plastic bottles (per week)",c3:"Disposable cups (per week)",c4:"Period (months)",calB:"Calculate",calO:"You will save",calK:"kg CO₂",calT2:"About what {t} tree(s) absorb in a year.",calC:"Reusable set: {s} ₸ (bag + bottle + thermo cup)",calE:"Enter at least one value.",ordT:"Place an order",ordS:"Pick items in the catalog — the total updates automatically.",empty:"Your cart is empty. Add items from the catalog.",tot:"Total",saved:"CO₂ saved: {c} kg",fn:"Your name",fp:"Phone",fa:"Delivery address",fm:"Your question or request",ordB:"Place order",ordOk:"Thank you, {n}! Order received. Total {s} ₸. We will call {p}.",conT:"Contact us",conS:"Leave a question — we reply within one business day.",fbB:"Send",fbOk:"Thank you, {n}! Request received, we will call {p}.",eName:"Enter your name.",ePhone:"Enter a valid phone number (at least 10 digits).",eMsg:"Write a message.",eCart:"Add an item to the cart first.",foot:"© 2026 Taza Qadam · Almaty · Student project"}
+};
+var P=[
+{i:"🛍️",p:2500,c:6,n:{kk:"Мақта сөмке",ru:"Хлопковая сумка",en:"Cotton tote bag"}},
+{i:"🍶",p:6900,c:9,n:{kk:"Болат бөтелке 750 мл",ru:"Стальная бутылка 750 мл",en:"Steel bottle 750 ml"}},
+{i:"☕",p:5400,c:7,n:{kk:"Термостақан 350 мл",ru:"Термостакан 350 мл",en:"Thermo cup 350 ml"}},
+{i:"🪥",p:1200,c:1.5,n:{kk:"Бамбук тіс щеткасы",ru:"Бамбуковая зубная щётка",en:"Bamboo toothbrush"}},
+{i:"🧼",p:1800,c:0.8,n:{kk:"Қатты сабын",ru:"Твёрдое мыло",en:"Solid soap bar"}},
+{i:"🥤",p:1500,c:0.5,n:{kk:"Болат сорғыш (4 дана)",ru:"Стальные трубочки (4 шт.)",en:"Steel straws (4 pcs)"}},
+{i:"🥬",p:3200,c:3,n:{kk:"Көкөніс торлары (3 дана)",ru:"Сетки для овощей (3 шт.)",en:"Produce mesh bags (3 pcs)"}},
+{i:"🐝",p:4200,c:2.5,n:{kk:"Балауыз орамалар",ru:"Восковые салфетки",en:"Beeswax wraps"}}];
+var F={bag:0.033,bottle:0.083,cup:0.11},KIT=2500+6900+5400;
+var lang="kk",cart={};
+function fmt(n){return Math.round(n).toLocaleString("ru-RU").replace(/\u00a0/g," ")}
+function t(k,o){var s=T[lang][k]||k;for(var x in o)s=s.replace("{"+x+"}",o[x]);return s}
+function render(){
+document.documentElement.lang=lang;
+document.querySelectorAll("[data-i]").forEach(function(e){e.textContent=t(e.dataset.i)});
+document.querySelectorAll(".lang button").forEach(function(b){b.classList.toggle("on",b.dataset.l===lang)});
+var g=document.getElementById("grid");g.innerHTML="";
+P.forEach(function(p,ix){var d=document.createElement("div");d.className="card";
+d.innerHTML='<div class="ico" aria-hidden="true">'+p.i+'</div><h3></h3><div class="price">'+fmt(p.p)+' ₸</div><div class="tag">−'+p.c+' '+t("calK")+'</div><button class="btn"></button>';
+d.querySelector("h3").textContent=p.n[lang];var b=d.querySelector("button");b.textContent=t("add");
+b.onclick=function(){cart[ix]=(cart[ix]||0)+1;renderCart()};g.appendChild(d)});
+renderCart();if(lastCalc)doCalc();
+}
+function renderCart(){
+var c=document.getElementById("cart");c.innerHTML="";var sum=0,co=0,n=0;
+Object.keys(cart).forEach(function(k){var q=cart[k],p=P[k];if(!q)return;n++;sum+=q*p.p;co+=q*p.c;
+var r=document.createElement("div");r.className="cart-row";
+var nm=document.createElement("span");nm.textContent=p.n[lang]+" — "+fmt(p.p*q)+" ₸";
+var w=document.createElement("span");
+var m=document.createElement("button");m.textContent="−";m.setAttribute("aria-label","−");m.onclick=function(){cart[k]--;renderCart()};
+var q2=document.createElement("span");q2.textContent=" "+q+" ";
+var a=document.createElement("button");a.textContent="+";a.setAttribute("aria-label","+");a.onclick=function(){cart[k]++;renderCart()};
+w.append(m,q2,a);r.append(nm,w);c.appendChild(r)});
+if(!n){c.innerHTML='<p class="tag">'+t("empty")+'</p>'}
+document.getElementById("sum").textContent=fmt(sum)+" ₸";
+document.getElementById("co2sum").textContent=n?t("saved",{c:co.toFixed(1)}):"";
+return sum}
+var lastCalc=false;
+function doCalc(){
+var a=+document.getElementById("c1").value||0,b=+document.getElementById("c2").value||0,
+d=+document.getElementById("c3").value||0,m=+document.getElementById("c4").value;
+var o=document.getElementById("calRes");
+if(a+b+d<=0){lastCalc=false;o.innerHTML='<span>'+t("calE")+'</span>';return}
+lastCalc=true;
+var kg=(a*F.bag+b*F.bottle+d*F.cup)*m*4.345;
+var trees=Math.max(1,Math.round(kg/21*(12/m)>0?kg/21:0));
+o.innerHTML='<small>'+t("calO")+'</small><b>'+kg.toFixed(1)+' '+t("calK")+'</b><small>'+t("calT2",{t:Math.max(1,Math.round(kg/21))})+'</small><br><small>'+t("calC",{s:fmt(KIT)})+'</small>'}
+function phoneOk(v){return v.replace(/\D/g,"").length>=10}
+function submit(e,nid,pid,extra,okKey,msgId,cb){
+e.preventDefault();var n=document.getElementById(nid).value.trim(),p=document.getElementById(pid).value.trim(),m=document.getElementById(msgId),er=null;
+if(!n)er="eName";else if(!phoneOk(p))er="ePhone";else if(extra&&extra())er=extra();
+if(er){m.innerHTML='<div class="err"></div>';m.firstChild.textContent=t(er);return}
+m.innerHTML='<div class="ok"></div>';m.firstChild.textContent=t(okKey,{n:n,p:p,s:fmt(cb?cb():0)});
+}
+document.getElementById("calcBtn").onclick=doCalc;
+document.getElementById("ordForm").onsubmit=function(e){
+submit(e,"on","op",function(){return renderCart()>0?null:"eCart"},"ordOk","ordMsg",function(){return renderCart()});
+if(document.querySelector("#ordMsg .ok")){cart={};setTimeout(renderCart,0);document.getElementById("ordForm").reset()}};
+document.getElementById("fbForm").onsubmit=function(e){
+submit(e,"fn2","fp2",function(){return document.getElementById("fm").value.trim()?null:"eMsg"},"fbOk","fbMsg");
+if(document.querySelector("#fbMsg .ok"))document.getElementById("fbForm").reset()};
+document.querySelectorAll(".lang button").forEach(function(b){b.onclick=function(){lang=b.dataset.l;document.getElementById("ordMsg").innerHTML="";document.getElementById("fbMsg").innerHTML="";render()}});
+render();
+</script>
+</body>
+</html>
